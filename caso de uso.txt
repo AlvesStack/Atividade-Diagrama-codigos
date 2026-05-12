@@ -1,0 +1,3 @@
+atores: cliente, entregador e restaurante
+
+casos de uso: fazer pedido, realizar pagamento, acompanhar entrega, gerenciar cardápio, aceitar pedido.
